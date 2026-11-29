@@ -326,6 +326,16 @@
     "status": "open",
     "opps": [
       {
+        "id": "ntPmVd5HAkSA0FKqSjT0",
+        "name": "David & Natasha Mihovilovic",
+        "company": "D MIHOVILOVIC & NH MIHOVILOVIC",
+        "amount": 4004,
+        "status": "open",
+        "stage": "PROCUREMENT UNDERWAY",
+        "isNew": "Yes",
+        "notes": "1 x WPSX-MUEC09J-160  Southern Cross Pump   (in stock - looking at December)"
+      },
+      {
         "id": "1b4rEOGJ8Z245TJCjFNn",
         "name": "Vo & Nguyen",
         "company": "TV VO, TL NGUYEN & TJ QUYNH",
@@ -401,7 +411,7 @@
         "company": "Janna",
         "amount": 308.72,
         "status": "open",
-        "stage": "P/O GENERATED",
+        "stage": "SHIPPING CONFIRMED",
         "isNew": "Yes",
         "notes": "QU-04272\n3 X SILGC01000001"
       },
@@ -905,6 +915,16 @@
     "pipelineName": "ROB's CUSTOM",
     "status": "won",
     "opps": [
+      {
+        "id": "EmaRTWj26K4kiD2xfw81",
+        "name": "D.m & N.t Tipton Tipton",
+        "company": "TIPTON",
+        "amount": 4185.72,
+        "status": "won",
+        "stage": "STORED/SHELVED",
+        "isNew": "Yes",
+        "notes": "1 x WPSX-MUGC47J-261 Southern Cross Pump (Sold - Holding till Darryl wants it delivered."
+      },
       {
         "id": "Ks49ERxJ6CpbdTXsk8A6",
         "name": "Quac Su Tran",

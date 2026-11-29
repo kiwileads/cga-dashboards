@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-11-29T01:52:02.439Z",
+    "type": "added",
+    "pipeline": "ROB's CUSTOM",
+    "name": "David & Natasha Mihovilovic",
+    "company": "D MIHOVILOVIC & NH MIHOVILOVIC",
+    "amount": 4004,
+    "status": "open",
+    "message": "New opportunity: David & Natasha Mihovilovic (ROB's CUSTOM) - $4004.00"
+  },
+  {
+    "date": "2026-11-29T01:52:02.439Z",
+    "type": "added",
+    "pipeline": "ROB's CUSTOM",
+    "name": "D.m & N.t Tipton Tipton",
+    "company": "TIPTON",
+    "amount": 4185.72,
+    "status": "won",
+    "message": "New opportunity: D.m & N.t Tipton Tipton (ROB's CUSTOM) - $4185.72"
+  },
+  {
     "date": "2026-11-27T03:28:44.410Z",
     "type": "added",
     "pipeline": "FERTILIZER",
@@ -5087,25 +5107,5 @@
     "amount": 7712.46,
     "status": "won",
     "message": "New opportunity: GRUNDFOS PUMPS (ROB's CUSTOM) - $7712.46"
-  },
-  {
-    "date": "2026-05-01T21:52:30.157Z",
-    "type": "removed",
-    "pipeline": "GENERAL MERCH",
-    "name": "PINE POSTS - TRAN2",
-    "company": "NUTRIEN AG SOLUTIONS",
-    "amount": 1925,
-    "status": "open",
-    "message": "Removed: PINE POSTS - TRAN2 (GENERAL MERCH) - $1925.00"
-  },
-  {
-    "date": "2026-05-01T21:52:30.157Z",
-    "type": "removed",
-    "pipeline": "ROB's CUSTOM",
-    "name": "SOUG - MULTISTAGE PUMP - WPF-MHQP-MINI",
-    "company": "Shire of Upper Gascoyne",
-    "amount": 2041.88,
-    "status": "open",
-    "message": "Removed: SOUG - MULTISTAGE PUMP - WPF-MHQP-MINI (ROB's CUSTOM) - $2041.88"
   }
 ]
