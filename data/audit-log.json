@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-08T06:58:37.937Z",
+    "type": "added",
+    "pipeline": "ROB's CUSTOM",
+    "name": "Shire Of Carnarvon",
+    "company": "SHIRE OF CARNARVON",
+    "amount": 17925.05,
+    "status": "open",
+    "message": "New opportunity: Shire Of Carnarvon (ROB's CUSTOM) - $17925.05"
+  },
+  {
+    "date": "2026-12-08T06:58:37.937Z",
+    "type": "added",
+    "pipeline": "ROB's CUSTOM",
+    "name": "Harvest Road",
+    "company": "Harvest Road Agribusiness",
+    "amount": 4004,
+    "status": "won",
+    "message": "New opportunity: Harvest Road (ROB's CUSTOM) - $4004.00"
+  },
+  {
     "date": "2026-11-29T01:52:02.439Z",
     "type": "added",
     "pipeline": "ROB's CUSTOM",
@@ -5087,25 +5107,5 @@
     "amount": 755.43,
     "status": "open",
     "message": "New opportunity: GRUNDFOS CM5-4 SINGLE PHASE (ROB's CUSTOM) - $755.43"
-  },
-  {
-    "date": "2026-05-01T21:52:30.157Z",
-    "type": "added",
-    "pipeline": "ROB's CUSTOM",
-    "name": "GREEN SHADECLOTH",
-    "company": "JACK MOREL",
-    "amount": 0,
-    "status": "open",
-    "message": "New opportunity: GREEN SHADECLOTH (ROB's CUSTOM) - $0.00"
-  },
-  {
-    "date": "2026-05-01T21:52:30.157Z",
-    "type": "added",
-    "pipeline": "ROB's CUSTOM",
-    "name": "GRUNDFOS PUMPS",
-    "company": "HILL SPRINGS PASTORAL PTY LTD",
-    "amount": 7712.46,
-    "status": "won",
-    "message": "New opportunity: GRUNDFOS PUMPS (ROB's CUSTOM) - $7712.46"
   }
 ]

@@ -326,12 +326,22 @@
     "status": "open",
     "opps": [
       {
+        "id": "Nu4FmnHyNQCl9tjgJ3vm",
+        "name": "Shire Of Carnarvon",
+        "company": "SHIRE OF CARNARVON",
+        "amount": 17925.05,
+        "status": "open",
+        "stage": "P/O GENERATED",
+        "isNew": "Yes",
+        "notes": "1 x WPG-96047315  Submersible Pump (waste water)\nQU-04298"
+      },
+      {
         "id": "ntPmVd5HAkSA0FKqSjT0",
         "name": "David & Natasha Mihovilovic",
         "company": "D MIHOVILOVIC & NH MIHOVILOVIC",
         "amount": 4004,
         "status": "open",
-        "stage": "PROCUREMENT UNDERWAY",
+        "stage": "STORED/SHELVED",
         "isNew": "Yes",
         "notes": "1 x WPSX-MUEC09J-160  Southern Cross Pump   (in stock - looking at December)"
       },
@@ -915,6 +925,16 @@
     "pipelineName": "ROB's CUSTOM",
     "status": "won",
     "opps": [
+      {
+        "id": "9GuIdEyAL4j26fP852Lw",
+        "name": "Harvest Road",
+        "company": "Harvest Road Agribusiness",
+        "amount": 4004,
+        "status": "won",
+        "stage": "STORED/SHELVED",
+        "isNew": "Yes",
+        "notes": "1 x WPSX-MUEC09J-160\nQU-04301"
+      },
       {
         "id": "EmaRTWj26K4kiD2xfw81",
         "name": "D.m & N.t Tipton Tipton",
