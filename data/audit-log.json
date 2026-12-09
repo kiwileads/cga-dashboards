@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-09T05:19:01.941Z",
+    "type": "added",
+    "pipeline": "ROB's CUSTOM",
+    "name": "Dean White",
+    "company": "Depomia Pty Ltd",
+    "amount": 4140.68,
+    "status": "open",
+    "message": "New opportunity: Dean White (ROB's CUSTOM) - $4140.68"
+  },
+  {
     "date": "2026-12-08T06:58:37.937Z",
     "type": "added",
     "pipeline": "ROB's CUSTOM",
@@ -5097,15 +5107,5 @@
     "amount": 2606.92,
     "status": "open",
     "message": "New opportunity: Irrigation Spares (ROB's CUSTOM) - $2606.92"
-  },
-  {
-    "date": "2026-05-01T21:52:30.157Z",
-    "type": "added",
-    "pipeline": "ROB's CUSTOM",
-    "name": "GRUNDFOS CM5-4 SINGLE PHASE",
-    "company": "ORP",
-    "amount": 755.43,
-    "status": "open",
-    "message": "New opportunity: GRUNDFOS CM5-4 SINGLE PHASE (ROB's CUSTOM) - $755.43"
   }
 ]

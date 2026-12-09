@@ -326,6 +326,16 @@
     "status": "open",
     "opps": [
       {
+        "id": "b799TmfStw1CTNhFq49u",
+        "name": "Dean White",
+        "company": "Depomia Pty Ltd",
+        "amount": 4140.68,
+        "status": "open",
+        "stage": "QUOTE ACCEPTED BY CLIENT",
+        "isNew": "Yes",
+        "notes": "25mtr x Crusader Hose 127mm\nQU-04304\nManual #39623"
+      },
+      {
         "id": "Nu4FmnHyNQCl9tjgJ3vm",
         "name": "Shire Of Carnarvon",
         "company": "SHIRE OF CARNARVON",
