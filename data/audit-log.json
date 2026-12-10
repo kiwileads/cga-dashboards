@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-10T09:11:44.644Z",
+    "type": "added",
+    "pipeline": "ROB's CUSTOM",
+    "name": "Hasley Ag",
+    "company": "",
+    "amount": 2288,
+    "status": "open",
+    "message": "New opportunity: Hasley Ag (ROB's CUSTOM) - $2288.00"
+  },
+  {
     "date": "2026-12-09T05:19:01.941Z",
     "type": "added",
     "pipeline": "ROB's CUSTOM",
@@ -5097,15 +5107,5 @@
     "amount": 0,
     "status": "open",
     "message": "New opportunity: STONE FRUIT PLIX LINERS (GENERAL MERCH) - $0.00"
-  },
-  {
-    "date": "2026-05-01T21:52:30.157Z",
-    "type": "added",
-    "pipeline": "ROB's CUSTOM",
-    "name": "Irrigation Spares",
-    "company": "RIVERSIDE FAMILY ORGANICS PTY LTD",
-    "amount": 2606.92,
-    "status": "open",
-    "message": "New opportunity: Irrigation Spares (ROB's CUSTOM) - $2606.92"
   }
 ]
