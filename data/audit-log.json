@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-11T10:46:18.028Z",
+    "type": "added",
+    "pipeline": "ROB's CUSTOM",
+    "name": "Gascoyne Water Co-Op",
+    "company": "",
+    "amount": 3312.54,
+    "status": "open",
+    "message": "New opportunity: Gascoyne Water Co-Op (ROB's CUSTOM) - $3312.54"
+  },
+  {
+    "date": "2026-12-11T10:46:18.028Z",
+    "type": "removed",
+    "pipeline": "ROB's CUSTOM",
+    "name": "Dean White",
+    "company": "Depomia Pty Ltd",
+    "amount": 4140.68,
+    "status": "open",
+    "message": "Removed: Dean White (ROB's CUSTOM) - $4140.68"
+  },
+  {
+    "date": "2026-12-11T10:46:18.028Z",
+    "type": "value_change",
+    "pipeline": "ROB's CUSTOM",
+    "name": "BQ Luu & TNT Pham",
+    "company": "",
+    "amount": 658.58,
+    "prevAmount": 315.7,
+    "message": "BQ Luu & TNT Pham: value changed $315.70 -> $658.58 (+342.88)"
+  },
+  {
+    "date": "2026-12-11T10:46:18.028Z",
+    "type": "status_change",
+    "pipeline": "ROB's CUSTOM",
+    "name": "BQ Luu & TNT Pham",
+    "company": "",
+    "amount": 658.58,
+    "prevStatus": "open",
+    "newStatus": "won",
+    "message": "BQ Luu & TNT Pham: status changed open -> won"
+  },
+  {
     "date": "2026-12-10T09:11:44.644Z",
     "type": "added",
     "pipeline": "ROB's CUSTOM",
@@ -5066,46 +5107,5 @@
     "prevStatus": "open",
     "newStatus": "won",
     "message": "DIESEL TANKS: status changed open -> won"
-  },
-  {
-    "date": "2026-05-11T22:06:57.850Z",
-    "type": "status_change",
-    "pipeline": "GENERAL MERCH",
-    "name": "BERLOTTI BEANS",
-    "company": "Monique",
-    "amount": 385,
-    "prevStatus": "open",
-    "newStatus": "won",
-    "message": "BERLOTTI BEANS: status changed open -> won"
-  },
-  {
-    "date": "2026-05-09T21:41:50.020Z",
-    "type": "added",
-    "pipeline": "IRRIGATION",
-    "name": "DIESEL & WATER TANK",
-    "company": "M RASO'S CONTRACTING",
-    "amount": 10000,
-    "status": "open",
-    "message": "New opportunity: DIESEL & WATER TANK (IRRIGATION) - $10000.00"
-  },
-  {
-    "date": "2026-05-06T21:55:57.682Z",
-    "type": "added",
-    "pipeline": "BIANCA's ORDERS",
-    "name": "BOOTS - DANE BALLARD",
-    "company": "SHIRE OF CARNARVON",
-    "amount": 209.15,
-    "status": "open",
-    "message": "New opportunity: BOOTS - DANE BALLARD (BIANCA's ORDERS) - $209.15"
-  },
-  {
-    "date": "2026-05-01T21:52:30.157Z",
-    "type": "added",
-    "pipeline": "GENERAL MERCH",
-    "name": "STONE FRUIT PLIX LINERS",
-    "company": "J & P CONSTANTINE",
-    "amount": 0,
-    "status": "open",
-    "message": "New opportunity: STONE FRUIT PLIX LINERS (GENERAL MERCH) - $0.00"
   }
 ]

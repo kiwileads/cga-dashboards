@@ -326,6 +326,16 @@
     "status": "open",
     "opps": [
       {
+        "id": "QIgjDjNbXGrxJ5R1QrmW",
+        "name": "Gascoyne Water Co-Op",
+        "company": "",
+        "amount": 3312.54,
+        "status": "open",
+        "stage": "P/O GENERATED",
+        "isNew": "Yes",
+        "notes": "20mtr x Crusader Flexibore 127mm\nQU-04309"
+      },
+      {
         "id": "XeYeb2LVP28pmYbkSF45",
         "name": "Hasley Ag",
         "company": "",
@@ -336,22 +346,12 @@
         "notes": "2 x WPG-92799796  cu202 units\nQU-04307"
       },
       {
-        "id": "b799TmfStw1CTNhFq49u",
-        "name": "Dean White",
-        "company": "Depomia Pty Ltd",
-        "amount": 4140.68,
-        "status": "open",
-        "stage": "QUOTE ACCEPTED BY CLIENT",
-        "isNew": "Yes",
-        "notes": "25mtr x Crusader Hose 127mm\nQU-04304\nManual #39623"
-      },
-      {
         "id": "Nu4FmnHyNQCl9tjgJ3vm",
         "name": "Shire Of Carnarvon",
         "company": "SHIRE OF CARNARVON",
         "amount": 17925.05,
         "status": "open",
-        "stage": "P/O GENERATED",
+        "stage": "STORED/SHELVED",
         "isNew": "Yes",
         "notes": "1 x WPG-96047315  Submersible Pump (waste water)\nQU-04298"
       },
@@ -421,19 +421,9 @@
         "company": "CARNARVON ELECTRICS",
         "amount": 9619.9,
         "status": "open",
-        "stage": "DELIVERY DELAYED",
-        "isNew": "Yes",
-        "notes": "QU-04278 DATED 17/11/2026"
-      },
-      {
-        "id": "0nJ8K3hSNIXQhScg7Cen",
-        "name": "BQ Luu & TNT Pham",
-        "company": "",
-        "amount": 315.7,
-        "status": "open",
         "stage": "DELIVERY ON SCHEDULE",
         "isNew": "Yes",
-        "notes": "7 x LASP-ARF12SVV  S Tine 32mm x 12mm"
+        "notes": "QU-04278 DATED 17/11/2026"
       },
       {
         "id": "tf6jKBkBGTZcZ1SShyN0",
@@ -951,7 +941,7 @@
         "company": "Harvest Road Agribusiness",
         "amount": 4004,
         "status": "won",
-        "stage": "STORED/SHELVED",
+        "stage": "COLLECTED BY CUSTOMER",
         "isNew": "Yes",
         "notes": "1 x WPSX-MUEC09J-160\nQU-04301"
       },
@@ -961,7 +951,7 @@
         "company": "TIPTON",
         "amount": 4185.72,
         "status": "won",
-        "stage": "STORED/SHELVED",
+        "stage": "COLLECTED BY CUSTOMER",
         "isNew": "Yes",
         "notes": "1 x WPSX-MUGC47J-261 Southern Cross Pump (Sold - Holding till Darryl wants it delivered."
       },
@@ -1054,6 +1044,16 @@
         "stage": "COLLECTED BY CUSTOMER",
         "isNew": "Yes",
         "notes": "WPF-SPM2.2 X 1 \nP71462 x 4"
+      },
+      {
+        "id": "0nJ8K3hSNIXQhScg7Cen",
+        "name": "BQ Luu & TNT Pham",
+        "company": "",
+        "amount": 658.58,
+        "status": "won",
+        "stage": "COLLECTED BY CUSTOMER",
+        "isNew": "Yes",
+        "notes": "7 x LASP-ARF12SVV  S Tine 32mm x 12mm"
       },
       {
         "id": "iG761F47dS9jDfcqKPy4",
